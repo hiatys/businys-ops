@@ -169,7 +169,7 @@ interface MiddlewareContext {
 
 - [Docs](https://businys.dev/docs)
 - [businy.dev](https://businys.dev)
-- [Issues](https://github.com/businys/ops/issues)
+- [Issues](https://github.com/hiatys/businys-ops/issues)
 
 ---
 
